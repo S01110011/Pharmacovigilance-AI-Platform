@@ -1,0 +1,7 @@
+case_id,age,sex,drug_count,key_drugs,adverse_event,required_hospitalization,polypharmacy_class,risk_score
+PV-2026-0001,82,F,5,"warfarin;amiodarone;diazepam;amitriptyline",fall,true,High,82
+PV-2026-0002,76,M,4,"simvastatin;clarithromycin",myalgia,false,Moderate,64
+PV-2026-0003,89,F,7,"diphenhydramine;oxybutynin;quetiapine",delirium,true,Critical,91
+PV-2026-0004,68,M,3,"metformin;contrast media",nausea,false,Low,34
+PV-2026-0005,74,F,6,"lisinopril;spironolactone",syncope,true,High,78
+

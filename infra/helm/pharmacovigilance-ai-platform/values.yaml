@@ -1,0 +1,9 @@
+api:
+  image: ghcr.io/s01110011/pharmacovigilance-ai-platform/api:latest
+  replicas: 3
+frontend:
+  image: ghcr.io/s01110011/pharmacovigilance-ai-platform/frontend:latest
+  replicas: 2
+ingress:
+  enabled: false
+  host: pharmacovigilance-ai-platform.local

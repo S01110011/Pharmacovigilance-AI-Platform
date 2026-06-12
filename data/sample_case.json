@@ -1,0 +1,36 @@
+{
+  "case_id": "PV-2026-0001",
+  "patient": {
+    "id": "SYN-P001",
+    "age": 82,
+    "sex": "F",
+    "diagnoses": ["atrial fibrillation", "hypertension", "insomnia"],
+    "renal_impairment": true,
+    "hepatic_impairment": false
+  },
+  "medications": [
+    { "name": "Warfarin", "dose": "5 mg", "route": "oral", "frequency": "daily", "indication": "atrial fibrillation" },
+    { "name": "Amiodarone", "dose": "200 mg", "route": "oral", "frequency": "daily", "indication": "rhythm control" },
+    { "name": "Diazepam", "dose": "5 mg", "route": "oral", "frequency": "nightly", "indication": "insomnia" },
+    { "name": "Amitriptyline", "dose": "25 mg", "route": "oral", "frequency": "nightly", "indication": "neuropathic pain" },
+    { "name": "Omeprazole", "dose": "20 mg", "route": "oral", "frequency": "daily", "indication": "reflux" }
+  ],
+  "adverse_events": [
+    {
+      "term": "fall",
+      "onset_days_after_start": 7,
+      "required_hospitalization": true,
+      "life_threatening": false,
+      "medically_important": true,
+      "dechallenge_positive": true,
+      "rechallenge_positive": false,
+      "alternative_causes": false
+    }
+  ],
+  "narrative": "Older adult using warfarin and amiodarone developed fall and bleeding concern after diazepam and amitriptyline exposure.",
+  "labs": {
+    "inr": 4.2,
+    "creatinine": 1.8
+  }
+}
+

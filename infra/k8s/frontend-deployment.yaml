@@ -1,0 +1,33 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: pv-frontend
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: pv-frontend
+  template:
+    metadata:
+      labels:
+        app: pv-frontend
+    spec:
+      containers:
+        - name: frontend
+          image: ghcr.io/s01110011/pharmacovigilance-ai-platform/frontend:latest
+          ports:
+            - containerPort: 3000
+          env:
+            - name: NEXT_PUBLIC_API_BASE_URL
+              value: https://api.pharmacovigilance-ai-platform.local
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: pv-frontend
+spec:
+  selector:
+    app: pv-frontend
+  ports:
+    - port: 80
+      targetPort: 3000

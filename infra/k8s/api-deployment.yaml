@@ -1,0 +1,52 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: pv-api
+  labels:
+    app: pv-api
+spec:
+  replicas: 3
+  selector:
+    matchLabels:
+      app: pv-api
+  template:
+    metadata:
+      labels:
+        app: pv-api
+    spec:
+      containers:
+        - name: api
+          image: ghcr.io/s01110011/pharmacovigilance-ai-platform/api:latest
+          ports:
+            - containerPort: 8000
+          env:
+            - name: ENVIRONMENT
+              value: production
+            - name: DATABASE_URL
+              valueFrom:
+                secretKeyRef:
+                  name: pv-secrets
+                  key: database-url
+          readinessProbe:
+            httpGet:
+              path: /api/v1/health
+              port: 8000
+            initialDelaySeconds: 10
+            periodSeconds: 10
+          livenessProbe:
+            httpGet:
+              path: /api/v1/health
+              port: 8000
+            initialDelaySeconds: 20
+            periodSeconds: 20
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: pv-api
+spec:
+  selector:
+    app: pv-api
+  ports:
+    - port: 80
+      targetPort: 8000

@@ -1,0 +1,2 @@
+"""Pharmacovigilance AI Platform backend."""
+

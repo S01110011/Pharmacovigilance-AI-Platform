@@ -1,0 +1,7 @@
+apiVersion: v2
+name: pharmacovigilance-ai-platform
+description: Helm chart for the Pharmacovigilance AI Platform
+type: application
+version: 0.1.0
+appVersion: "0.1.0"
+
