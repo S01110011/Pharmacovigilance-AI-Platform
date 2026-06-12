@@ -1,0 +1,10 @@
+{
+  "medications": ["aspirin", "warfarin", "metformin", "gabapentin", "simvastatin", "clarithromycin"],
+  "adverse_events": {
+    "rash": {"icd10": "L27.0", "snomed": "271807003"},
+    "bleeding": {"icd10": "R58", "snomed": "131148009"},
+    "nausea": {"icd10": "R11.0", "snomed": "422587007"},
+    "dizziness": {"icd10": "R42", "snomed": "404640003"}
+  }
+}
+

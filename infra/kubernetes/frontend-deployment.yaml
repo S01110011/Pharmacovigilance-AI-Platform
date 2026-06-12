@@ -1,0 +1,31 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: pharma-ai-frontend
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: pharma-ai-frontend
+  template:
+    metadata:
+      labels:
+        app: pharma-ai-frontend
+    spec:
+      containers:
+        - name: frontend
+          image: pharma-ai-frontend:0.1.0
+          ports:
+            - containerPort: 3000
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: pharma-ai-frontend
+spec:
+  selector:
+    app: pharma-ai-frontend
+  ports:
+    - port: 3000
+      targetPort: 3000
+

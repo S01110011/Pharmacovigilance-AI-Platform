@@ -1,0 +1,10 @@
+stages:
+  train_reference_model:
+    cmd: python -m ml.train
+    deps:
+      - data/sample/compounds.json
+      - ml/train.py
+      - ml/features.py
+    outs:
+      - models/reference_model.json
+

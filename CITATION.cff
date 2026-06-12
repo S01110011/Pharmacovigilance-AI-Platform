@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+title: Pharmaceutical AI Discovery Platform
+message: "If you use this platform, please cite it as below."
+type: software
+authors:
+  - family-names: Platform
+    given-names: Contributors
+version: 0.1.0
+license: MIT
+repository-code: "https://github.com/example/pharmaceutical-ai-discovery-platform"
+keywords:
+  - artificial intelligence
+  - drug discovery
+  - pharmacovigilance
+  - QSAR
+  - ADMET
+  - MLOps
+

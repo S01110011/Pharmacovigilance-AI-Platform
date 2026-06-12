@@ -1,0 +1,21 @@
+[
+  {
+    "compound_id": "CMPD-ASPIRIN",
+    "name": "aspirin",
+    "smiles": "CC(=O)Oc1ccccc1C(=O)O",
+    "source": "example"
+  },
+  {
+    "compound_id": "CMPD-METFORMIN",
+    "name": "metformin",
+    "smiles": "CNC(=N)N=C(N)N",
+    "source": "example"
+  },
+  {
+    "compound_id": "CMPD-CAFFEINE",
+    "name": "caffeine",
+    "smiles": "Cn1cnc2n(C)c(=O)n(C)c(=O)c12",
+    "source": "example"
+  }
+]
+

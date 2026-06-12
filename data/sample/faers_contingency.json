@@ -1,0 +1,19 @@
+[
+  {
+    "drug": "aspirin",
+    "adverse_event": "gastrointestinal bleeding",
+    "a": 120,
+    "b": 2400,
+    "c": 800,
+    "d": 50000
+  },
+  {
+    "drug": "metformin",
+    "adverse_event": "lactic acidosis",
+    "a": 45,
+    "b": 10000,
+    "c": 100,
+    "d": 90000
+  }
+]
+

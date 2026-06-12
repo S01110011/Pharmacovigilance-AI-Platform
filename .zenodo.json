@@ -1,0 +1,20 @@
+{
+  "title": "Pharmaceutical AI Discovery Platform",
+  "upload_type": "software",
+  "description": "Reference platform for AI-assisted drug discovery, molecular property prediction, pharmacovigilance, explainable AI, knowledge graphs, clinical NLP, and MLOps.",
+  "creators": [
+    {
+      "name": "Platform Contributors"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "drug discovery",
+    "pharmacovigilance",
+    "AI",
+    "ADMET",
+    "QSAR",
+    "MLOps"
+  ]
+}
+
