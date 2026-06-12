@@ -1,5 +1,7 @@
+import pytest
 from fastapi.testclient import TestClient
 
+from backend.app.core.config import Settings
 from backend.app.main import create_app
 
 
@@ -31,3 +33,7 @@ def test_clinical_nlp_endpoint() -> None:
     assert "aspirin" in payload["medications"]
     assert "bleeding" in payload["adverse_events"]
 
+
+def test_production_requires_strong_secret_key() -> None:
+    with pytest.raises(ValueError):
+        Settings(environment="production", secret_key="short")

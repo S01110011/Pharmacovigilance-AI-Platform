@@ -3,8 +3,8 @@ services:
     image: postgres:16
     environment:
       POSTGRES_DB: pharma_ai
-      POSTGRES_USER: pharma
-      POSTGRES_PASSWORD: pharma
+      POSTGRES_USER: ${POSTGRES_USER:-pharma}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-pharma_dev_password}
     ports:
       - "5432:5432"
     volumes:
@@ -20,8 +20,9 @@ services:
       context: ../backend
     environment:
       PHARMA_AI_ENVIRONMENT: docker
-      PHARMA_AI_DATABASE_URL: postgresql+psycopg://pharma:pharma@postgres:5432/pharma_ai
+      PHARMA_AI_DATABASE_URL: postgresql+psycopg://${POSTGRES_USER:-pharma}:${POSTGRES_PASSWORD:-pharma_dev_password}@postgres:5432/pharma_ai
       PHARMA_AI_REDIS_URL: redis://redis:6379/0
+      PHARMA_AI_SECRET_KEY: ${PHARMA_AI_SECRET_KEY:-docker-development-secret-key-change-before-production}
     ports:
       - "8000:8000"
     depends_on:
@@ -40,4 +41,3 @@ services:
 
 volumes:
   postgres-data:
-

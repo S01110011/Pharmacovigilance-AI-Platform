@@ -7,7 +7,7 @@ authors:
     given-names: Contributors
 version: 0.1.0
 license: MIT
-repository-code: "https://github.com/example/pharmaceutical-ai-discovery-platform"
+repository-code: "https://github.com/S01110011/Pharmacovigilance-AI-Platform"
 keywords:
   - artificial intelligence
   - drug discovery
@@ -15,4 +15,3 @@ keywords:
   - QSAR
   - ADMET
   - MLOps
-

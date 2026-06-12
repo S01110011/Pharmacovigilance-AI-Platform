@@ -2,6 +2,8 @@
 
 Industrial-grade reference platform for AI-assisted drug discovery, molecular safety assessment, pharmacovigilance, clinical NLP, knowledge graphs, explainable AI, and MLOps.
 
+Repository: `https://github.com/S01110011/Pharmacovigilance-AI-Platform`
+
 The project is inspired by the scientific scope of *Artificial Intelligence in Drug Discovery* (Expert Opinion on Drug Discovery, DOI: `10.1080/17460441.2021.1909567`) and is organized as a professional portfolio system for pharma, biotech, CRO, translational medicine, and healthcare AI teams.
 
 ## Capabilities
@@ -33,6 +35,7 @@ scripts/     Developer and release automation
 ## Quick Start
 
 ```bash
+cp .env.example .env
 docker compose -f infra/docker-compose.yml up --build
 ```
 
@@ -67,3 +70,6 @@ uvicorn app.main:app --reload
 
 The repository includes validation-oriented reports and reproducible demo endpoints. Production deployments should replace demonstration rules/models with validated datasets, locked model artifacts, external audit trails, and regulated model lifecycle controls.
 
+## Production Notice
+
+This repository is suitable for professional demonstration, architecture review, and software validation workflows. It does not ship clinically validated predictive models and must not be used for patient care, prescribing, or regulated submissions without independent model validation, data governance approval, cybersecurity review, and quality management controls.

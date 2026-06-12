@@ -8,6 +8,13 @@
     }
   ],
   "license": "MIT",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/S01110011/Pharmacovigilance-AI-Platform",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ],
   "keywords": [
     "drug discovery",
     "pharmacovigilance",
@@ -17,4 +24,3 @@
     "MLOps"
   ]
 }
-
